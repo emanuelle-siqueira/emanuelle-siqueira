@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Emanuele Siqueira Júnior
+# 👋 Olá, eu sou Emanuele Siqueira
 
 🎓 Acadêmica de Egenharia de Software
 💻 Focado em Suporte Técnico e Desenvolvimento  
