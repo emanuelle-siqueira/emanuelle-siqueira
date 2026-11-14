@@ -1,59 +1,61 @@
-# 👋 Olá, eu sou Emanuele Siqueira
+# 👋 Olá, eu sou Emanuele Siqueira!
 
-🎓 Acadêmica de Egenharia de Software
-💻 Focado em Suporte Técnico e Desenvolvimento  
-📍 Manaus - AM  
+🎓 Estudante de **Engenharia de Software na Universidade Federal do Amazonas (UFAM)**  
+💻 Interesse em **Desenvolvimento de Software, Suporte Técnico e Infraestrutura de TI**  
+📍 Manaus, Amazonas, Brasil
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou estudante da área de TI, com experiência em rotinas administrativas e suporte técnico.  
-Tenho interesse em aprender cada vez mais sobre desenvolvimento e infraestrutura, buscando sempre evoluir minhas habilidades e contribuir com soluções eficientes.
+Sou estudante de Engenharia de Software na UFAM, apaixonada por tecnologia e sempre em busca de novos conhecimentos e desafios.
 
----
+Tenho experiência em **suporte técnico e rotinas administrativas**, que contribuíram para o desenvolvimento das minhas habilidades de organização, comunicação, resolução de problemas e trabalho em equipe.
 
-## 💼 Experiência
+Atualmente, busco aprimorar meus conhecimentos em **desenvolvimento de software, infraestrutura e ferramentas de TI**, colocando em prática o que aprendo na graduação e em projetos pessoais e acadêmicos.
 
-### 🗂️ Jovem Aprendiz Administrativo
-- Apoio em rotinas administrativas  
-- Organização de documentos e arquivos  
-- Lançamento de dados em planilhas  
-- Atendimento ao público  
+Meu objetivo é continuar evoluindo profissionalmente e contribuir para o desenvolvimento de soluções tecnológicas.
 
-### 💻 Bolsista - Projeto com GLPI
-- Gerenciamento de chamados utilizando o GLPI  
-- Abertura, acompanhamento e resolução de tickets  
-- Suporte técnico a usuários  
-- Organização e controle de demandas de TI  
+## 💼 Experiências
 
----
+### 💻 Bolsista | Suporte Técnico com GLPI
+- Gerenciamento e acompanhamento de chamados utilizando o GLPI.
+- Registro, atualização e organização de tickets.
+- Suporte técnico aos usuários.
+- Acompanhamento e controle de demandas de TI.
+
+### 🗂️ Jovem Aprendiz | Administrativo
+- Apoio às atividades e rotinas administrativas.
+- Organização e atualização de documentos e informações.
+- Elaboração e manutenção de planilhas no Excel.
+- Atendimento e suporte às demandas do setor.
 
 ## 🛠️ Tecnologias e Ferramentas
 
-- C
-- Python 
-- Excel e Pacote Office
-- GLPI
-- Git e GitHub
-- MySQL
-- JavaScript
-- HTML
+**Linguagens de programação:**  
+C • Python • JavaScript
 
----
+**Desenvolvimento Web:**  
+HTML • CSS
+
+**Banco de Dados:**  
+MySQL
+
+**Ferramentas e Plataformas:**  
+Git • GitHub • GLPI • Excel • Pacote Office
 
 ## 📚 Atualmente estudando
 
-- Redes de Computadores
-- Docker  
+- 🌐 Redes de Computadores
+- 🐳 Docker e Contêineres
+- ⚙️ Desenvolvimento de Software
+- 🔧 Ferramentas e práticas de infraestrutura de TI
+
+## 📫 Vamos nos conectar?
+
+📧 **Email:** emanuelle.siqr@gmail.com  
+💼 **LinkedIn:** [Emanuele Siqueira](https://www.linkedin.com/in/emanuelle-fabar-santos-siqueira/)
 
 ---
 
-## 📫 Contato
-
-- Email: emanuelle.siqr@gmail.com
-- LinkedIn: https://www.linkedin.com/in/emanuelle-fabar-santos-siqueira/
-
----
-
-✨ Sempre em busca de aprender algo novo e crescer na área de tecnologia!
+✨ *Sempre aprendendo, explorando novas tecnologias e transformando conhecimento em prática.*
